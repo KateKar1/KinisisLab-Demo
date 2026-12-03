@@ -23,9 +23,26 @@ Through this project, I had the opportunity to work with motion sensors, game de
 
 ## Demo
 
-https://github.com/user-attachments/assets/90c0648f-a0fe-431d-be78-582b2fd835b7
+https://github.com/user-attachments/assets/5dfa6f78-8f66-4eb0-b7c1-f34983ed5680
 
+## Running the Demo
 
+The application can be tested without a physical micro:bit sensor using keyboard input.
+
+1. Open the project in Unity.
+2. Open `Assets/Scenes/Game.unity`.
+3. Select **GameManager** in the Hierarchy.
+4. In the Inspector, enable **Use Keyboard** under the **Reach Detector** component.
+5. Save the scene and open the MainMenu scene.
+6. Enter Play Mode and start an exercise.
+
+## Demo Database
+
+This version uses a separate Supabase database populated with synthetic patient and session data.
+
+The dashboard includes historical data for both legs, exercise types and difficulty levels.
+
+The demo database is shared and publicly writable. Please do not enter real patient information.
 
 
 
